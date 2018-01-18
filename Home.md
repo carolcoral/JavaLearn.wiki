@@ -1,1 +1,19 @@
-Welcome to the JavaLearn wiki!
+# Welcome to the JavaLearn wiki!
+
+# [Java](https://baike.baidu.com/item/java/85979)
+
+* 导语：
+
+     >开始学习JavaEE开发了，从JavaSE部分开始做记录。适合于有一点编程基础的同学共同学习和了解。若有任何疑问可以在我的博客上私信我或给我留言，收到后会第一时间回复，谢谢。望共勉！
+
+     >博客地址：<a src="http://blog.csdn.net/carolcoral" target="_blank">http://blog.csdn.net/carolcoral</a>
+
+     >联系邮箱：<a mailto="lxw@cnkj.site" target="_blank">lxw@cnkj.site</a>
+
+* 相关手册
+
+     >1.[JDK1.6 中文版手册](http://tool.oschina.net/apidocs/apidoc?api=jdk-zh)
+
+     >2.[OracleSQL 12(12.1)](https://docs.oracle.com/database/121/SQLRF/toc.htm)
+     
+     >3.[w3school](http://www.w3school.com.cn)
