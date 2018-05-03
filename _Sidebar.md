@@ -1,7 +1,7 @@
 <p align="center">目        录</p>
 <ul style="display:block;line-height:18px;text-decoration: none;padding: 18px;width: 200px;height: auto;margin-top: -25px;">
 <li style="display: inline-block;line-height: 16px;text-decoration: none;vertical-align: middle;height: 30px;">
-<a href="https://github.com/carolcoral/JavaLearn/wiki/%E5%BA%8F%E8%A8%80" style="text-decoration: none;display: block;">序  言</a>
+<a href="https://github.com/carolcoral/JavaLearn/wiki" style="text-decoration: none;display: block;">序  言</a>
 <ul style="display: block;margin-top: -16px;margin-top: -20px;">
 </ul>
 </li>
