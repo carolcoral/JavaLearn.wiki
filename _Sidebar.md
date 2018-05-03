@@ -8,7 +8,7 @@
 </br>
 
 <li style="display: inline-block;line-height: 16px;text-decoration: none;vertical-align: middle;height: 60px;">
-<a href="https://github.com/carolcoral/JavaLearn/wiki/JAVASE#javase" style="text-decoration: none;display: block;">一、JavaSE 面向对象基础</a>
+<a href="https://github.com/carolcoral/JavaLearn/wiki/JAVASE" style="text-decoration: none;display: block;">一、JavaSE 面向对象基础</a>
 <ul style="display: block;margin-top: 5px;">
 <li style="display: block;padding: 4px;"><a href="https://github.com/carolcoral/JavaLearn/wiki/JAVASE#arithmetic%E5%8C%85%E5%90%AB%E5%AD%A6%E4%B9%A0-javase-%E4%B8%AD%E4%B8%BB%E8%A6%81%E9%9C%80%E8%A6%81%E4%BA%86%E8%A7%A3%E5%92%8C%E5%AD%A6%E4%B9%A0%E7%9A%84%E5%86%85%E5%AE%B9%E7%9A%84%E6%96%87%E6%9C%AC%E8%B5%84%E6%96%99" style="text-decoration: none;display: block;">Arithmetic 资料</a></li>
 <li style="display: block;padding: 4px;"><a href="https://github.com/carolcoral/JavaLearn/wiki/JAVASE#code%E5%8C%85%E5%90%AB-javase-%E4%B8%AD-%E5%AD%A6%E4%B9%A0%E8%BF%87%E7%A8%8B%E4%B8%AD%E6%89%80%E7%BC%96%E5%86%99%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%A3%E7%A0%81%E4%BB%A5%E4%B8%8B%E4%BB%85%E5%88%97%E5%87%BA%E9%83%A8%E5%88%86%E9%87%8D%E8%A6%81%E4%BB%A3%E7%A0%81%E9%93%BE%E6%8E%A5" style="text-decoration: none;display: block;">Code 代码</li>
@@ -19,7 +19,7 @@
 </br>   
 
 <li style="display: inline-block;line-height: 16px;text-decoration: none;vertical-align: middle;height: 60px;">
-<a href="https://github.com/carolcoral/JavaLearn/wiki/OracleSQL#oraclesql" style="text-decoration: none;display: block;">二、OracleSQL 数据库开发</a>
+<a href="https://github.com/carolcoral/JavaLearn/wiki/OracleSQL" style="text-decoration: none;display: block;">二、OracleSQL 数据库开发</a>
 <ul style="display: block;margin-top: 5px;">
 <li style="display: block;padding: 4px;"><a href="https://github.com/carolcoral/JavaLearn/wiki/OracleSQL#arithmetic%E5%8C%85%E5%90%AB%E5%AD%A6%E4%B9%A0-oraclesql-%E4%B8%AD%E4%B8%BB%E8%A6%81%E9%9C%80%E8%A6%81%E4%BA%86%E8%A7%A3%E5%92%8C%E5%AD%A6%E4%B9%A0%E7%9A%84%E5%86%85%E5%AE%B9%E7%9A%84%E6%96%87%E6%9C%AC%E8%B5%84%E6%96%99" style="text-decoration: none;display: block;">Arithmetic 资料</a></li>
 <li style="display: block;padding: 4px;"><a href="https://github.com/carolcoral/JavaLearn/wiki/OracleSQL#code%E5%8C%85%E5%90%AB-oraclesql-%E5%AD%A6%E4%B9%A0%E8%BF%87%E7%A8%8B%E4%B8%AD%E6%89%80%E7%BC%96%E5%86%99%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%A3%E7%A0%81%E4%BB%A5%E4%B8%8B%E4%BB%85%E5%88%97%E5%87%BA%E9%83%A8%E5%88%86%E9%87%8D%E8%A6%81%E4%BB%A3%E7%A0%81%E9%93%BE%E6%8E%A5" style="text-decoration: none;display: block;">Code 代码</li>
