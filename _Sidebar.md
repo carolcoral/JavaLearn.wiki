@@ -65,7 +65,7 @@
 </br>
 
 <li style="display: inline-block;line-height: 16px;text-decoration: none;vertical-align: middle;height: 60px;">
-<a href="https://github.com/carolcoral/JavaLearn/wiki/%E9%9D%A2%E8%AF%95%E9%A2%98%E6%B1%87%E6%80%BB" style="text-decoration: none;display: block;">七、JAVA 面试题汇总（附答案）</a>
+<a href="https://github.com/carolcoral/JavaLearn/wiki/%E9%9D%A2%E8%AF%95%E9%A2%98%E6%B1%87%E6%80%BB" style="text-decoration: none;display: block;">七、JAVA 面试题汇总</a>
 </li>
 </br>
 
