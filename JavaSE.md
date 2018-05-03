@@ -1,4 +1,4 @@
-## [JavaSE](https://github.com/carolcoral/JavaLearn/tree/master/JavaSE)
+## [JavaSE](https://github.com/carolcoral/JavaLearn/wiki/JavaSE)
 
 * ### Arithmetic（包含学习 JavaSE 中主要需要了解和学习的内容的文本资料）
 
