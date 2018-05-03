@@ -1,6 +1,6 @@
 # <a href="https://github.com/carolcoral/JavaLearn/wiki/HOME/" name="java">序言</a>
 
-* <a name="daoyu" href="">导语：</a>
+* <a name="daoyu" href="#">导语：</a>
 
      >开始学习JavaEE开发了，从JavaSE部分开始做记录。适合于有一点编程基础的同学共同学习和了解。若有任何疑问可以在我的博客上私信我或给我留言，收到后会第一时间回复，谢谢。望共勉！
      
@@ -10,7 +10,7 @@
 
      >联系邮箱：<a mailto="lxw@cnkj.site" target="_blank">lxw@cnkj.site</a>
 
-* <a name="shouce" href="">相关手册</a>
+* <a name="shouce" href="#">相关手册</a>
 
      >1.[JDK1.6 中文版手册](http://tool.oschina.net/apidocs/apidoc?api=jdk-zh)
 
