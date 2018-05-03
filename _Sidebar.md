@@ -1,7 +1,5 @@
-<h1><p align="center">目        录</p></h1>
-
+<p align="center">目        录</p>
 <ul style="display:block;line-height:18px;text-decoration: none;padding: 18px;width: 200px;height: auto;margin-top: -25px;">
-
 <li style="display: inline-block;line-height: 16px;text-decoration: none;vertical-align: middle;height: 30px;">
 <a href="#java" style="text-decoration: none;display: block;">序  言</a>
 <ul style="display: block;margin-top: -16px;margin-top: -20px;">
