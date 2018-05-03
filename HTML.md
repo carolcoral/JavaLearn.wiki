@@ -1,4 +1,4 @@
-## <a href="https://github.com/carolcoral/JavaLearn/tree/master/HTML" name="HTML">HTML前端开发</a>
+## <a href="https://github.com/carolcoral/JavaLearn/wiki/HTML/" name="HTML">HTML前端开发</a>
 
 * ### <a name="html_arithmetic">Arithmetic（包含学习 HTML 中主要需要了解和学习的内容的文本资料）</a>
 
