@@ -1,4 +1,4 @@
-# <a href="https://baike.baidu.com/item/java/85979" name="java">序言</a>
+# <a href="https://github.com/carolcoral/JavaLearn/wiki/HOME/" name="java">序言</a>
 
 * <a name="daoyu">导语：</a>
 
